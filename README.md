@@ -54,4 +54,6 @@ How you navigate to `/workspace` changes which component renders.
 - **`index.vue` ran:** URL changes immediately to `/workspace/tab-1` or `/workspace/tab-2`.
 - **`_parent.vue` ran:** URL stays at `/workspace` and you see the tab links with no content on the page and  redirect happening.
 
+There is also a router guard that logs the route file in the console.
+
 Both routes share the path `/workspace` in the generated route map (`/workspace/` → `/workspace`), but only the RouterLink navigation path hits `index.vue`.
