@@ -52,13 +52,6 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
-    '/workspace/': RouteRecordInfo<
-      '/workspace/',
-      '/workspace',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
     '/workspace/untabbed': RouteRecordInfo<
       '/workspace/untabbed',
       '/workspace/untabbed',
@@ -107,14 +100,6 @@ declare module 'vue-router/auto-routes' {
     'src/pages/workspace/(tabs)/tab-2.vue': {
       routes:
         | '/workspace/(tabs)/tab-2'
-      views:
-        | never
-      pathParamNames:
-        | never
-    }
-    'src/pages/workspace/index.vue': {
-      routes:
-        | '/workspace/'
       views:
         | never
       pathParamNames:

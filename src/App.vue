@@ -5,7 +5,7 @@ import { RouterLink, RouterView } from 'vue-router'
 <template>
   <nav>
     <RouterLink :to="{ name: '/(home)' }">Home</RouterLink>
-    <RouterLink :to="{ name: '/workspace/' }">Workspace</RouterLink>
+    <RouterLink :to="{ path: '/workspace' }">Workspace</RouterLink>
   </nav>
   <RouterView />
 </template>
